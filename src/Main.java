@@ -22,5 +22,7 @@ public class Main {
         for (int i = 0; i < result.size(); i++) {
             System.out.println("Полка " + (i+1) + ": " + result.get(i));
         }
+
+        BookShelfOrginizer.getBook(books, 15);
     }
 }
